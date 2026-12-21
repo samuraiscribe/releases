@@ -28,9 +28,14 @@ save the report so you can email it instead.
 
 ## Request a feature
 
-The [issues](https://github.com/samuraiscribe/releases/issues) here are feature votes. Search
-first. If your idea is already listed, give it a 👍. That's how we decide what to build next. If
-it isn't there, [open a new request](https://github.com/samuraiscribe/releases/issues/new/choose).
+Post ideas on [Discord](https://discord.com/invite/wwVBmNEuzZ). Other users can add to them there,
+and it's where we talk about what's coming next. If you don't use Discord, the app has
+**Settings → Support → Suggest an idea**.
+
+The [issues](https://github.com/samuraiscribe/releases/issues) here are a few public votes, mostly
+for things people want before they start using the app, like
+[Linux support](https://github.com/samuraiscribe/releases/issues/1). If one matches what you want,
+give it a 👍. That count helps decide what gets built.
 
 Please don't post bugs or anything about your own meetings here, because issues are public and
 permanent. Use the in-app report, Discord, or email instead.
